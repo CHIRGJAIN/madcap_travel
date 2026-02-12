@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Vacations Madcap</title>
+  <desc id="desc">Luxury travel visual with circular destination motifs</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071d2b" />
+      <stop offset="55%" stop-color="#0b394d" />
+      <stop offset="100%" stop-color="#112f3b" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8d07c" />
+      <stop offset="100%" stop-color="#d29f42" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f8d07c" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#f8d07c" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="900" cy="310" r="270" fill="none" stroke="url(#gold)" stroke-opacity="0.35" stroke-width="2" />
+  <circle cx="900" cy="310" r="200" fill="none" stroke="#3ec7be" stroke-opacity="0.2" stroke-width="2" />
+  <circle cx="900" cy="310" r="130" fill="url(#glow)" />
+
+  <g fill="#f6c86b">
+    <circle cx="900" cy="40" r="8" />
+    <circle cx="1162" cy="310" r="8" />
+    <circle cx="900" cy="580" r="8" />
+    <circle cx="638" cy="310" r="8" />
+  </g>
+
+  <text x="96" y="260" fill="#f8d07c" font-size="36" font-family="Cormorant Garamond, Georgia, serif" letter-spacing="7" text-transform="uppercase">Vacations Madcap</text>
+  <text x="96" y="330" fill="#ffffff" font-size="64" font-weight="700" font-family="Cormorant Garamond, Georgia, serif">Luxury Travel</text>
+  <text x="96" y="392" fill="#b8cad3" font-size="28" font-family="Inter, Arial, sans-serif">International Holidays and Curated Experiences</text>
+</svg>
+
